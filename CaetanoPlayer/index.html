@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="Página de instalação do CaetanoPlayer para Android, TV Box e Fire TV.">
+  <title>Instalar o CaetanoPlayer</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #07111f;
+      --card: #101c2c;
+      --card-2: #16263a;
+      --text: #e8f1fb;
+      --muted: #9fb1c5;
+      --blue: #1479ff;
+      --blue-2: #3794ff;
+      --green: #2ea043;
+      --border: #263950;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 36px 18px 52px;
+      background: radial-gradient(900px 440px at 50% -140px, #123b6b 0%, var(--bg) 70%);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.5;
+      text-align: center;
+    }
+    main { max-width: 640px; margin: 0 auto; }
+    .logo {
+      width: 76px;
+      height: 76px;
+      margin: 0 auto 16px;
+      display: block;
+      border-radius: 20px;
+      box-shadow: 0 12px 34px rgba(20, 121, 255, .32);
+    }
+    h1 { margin: 0 0 6px; font-size: 2rem; letter-spacing: -.025em; }
+    .version { margin: 0 0 4px; color: var(--muted); font-size: .95rem; }
+    .lead { margin: 0 0 28px; color: var(--muted); }
+    .hint {
+      display: none;
+      margin: 0 0 22px;
+      padding: 12px 16px;
+      border: 1px solid rgba(210, 153, 34, .35);
+      border-radius: 10px;
+      background: rgba(210, 153, 34, .12);
+      color: #e3b341;
+      font-size: .9rem;
+    }
+    .hint.show { display: block; }
+    .btn {
+      display: block;
+      margin: 16px 0;
+      padding: 22px;
+      border: 1px solid rgba(255, 255, 255, .08);
+      border-radius: 15px;
+      background: var(--blue);
+      color: #fff;
+      text-decoration: none;
+      font-size: 1.35rem;
+      font-weight: 700;
+      transition: background .15s ease, transform .06s ease;
+    }
+    .btn:hover { background: var(--blue-2); }
+    .btn:active { transform: scale(.99); }
+    .btn small {
+      display: block;
+      margin-top: 7px;
+      font-size: .92rem;
+      font-weight: 400;
+      opacity: .88;
+    }
+    .tag {
+      display: inline-block;
+      margin-left: 8px;
+      padding: 2px 8px;
+      border: 1px solid rgba(63, 185, 80, .35);
+      border-radius: 999px;
+      background: rgba(35, 134, 54, .18);
+      color: #7ee787;
+      font-size: .7rem;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      vertical-align: middle;
+    }
+    section {
+      margin-top: 28px;
+      padding: 22px;
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      background: var(--card);
+      text-align: left;
+    }
+    h2 { margin: 0 0 13px; font-size: 1.05rem; }
+    ol { margin: 0; padding-left: 22px; color: var(--muted); }
+    ol li { margin-bottom: 11px; }
+    ol li strong { color: var(--text); font-weight: 600; }
+    .note { margin: 16px 0 0; color: var(--muted); font-size: .9rem; }
+    details { margin-top: 22px; color: var(--muted); font-size: .85rem; }
+    summary { cursor: pointer; }
+    code {
+      display: block;
+      margin-top: 8px;
+      padding: 11px 12px;
+      overflow-wrap: anywhere;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #0a1420;
+      color: #c9d7e6;
+      font-size: .74rem;
+    }
+    .foot { margin-top: 28px; color: #6f8195; font-size: .8rem; }
+    .foot a { color: #6f8195; }
+    @media (max-width: 420px) {
+      body { padding-top: 26px; }
+      h1 { font-size: 1.75rem; }
+      .btn { font-size: 1.18rem; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <img class="logo" src="icon.png" alt="Ícone do CaetanoPlayer" width="76" height="76">
+  <h1>CaetanoPlayer</h1>
+  <p class="version">Versão 1.0.3 · versionCode 4</p>
+  <p class="lead">Baixe e instale no celular, TV Box ou Fire TV</p>
+
+  <p class="hint" id="hint">Abra esta página no aparelho Android que receberá o aplicativo.</p>
+
+  <a class="btn" href="https://github.com/fladimircaetano-hub/apps-apk/releases/download/caetano-v1.0.3/CaetanoPlayer-1.0.3.apk" rel="noopener" download>
+    Baixar CaetanoPlayer <span class="tag">Atual</span>
+    <small>Android 7.0 ou superior · 8,89 MB</small>
+  </a>
+
+  <section>
+    <h2>Como instalar</h2>
+    <ol>
+      <li><strong>Toque em Baixar CaetanoPlayer</strong> e aguarde o download terminar.</li>
+      <li><strong>Abra o arquivo baixado</strong> no aviso de download ou na pasta Downloads.</li>
+      <li>Se o Android pedir, <strong>permita instalar apps desta fonte</strong>.</li>
+      <li>Toque em <strong>Instalar</strong> e depois em <strong>Abrir</strong>.</li>
+    </ol>
+    <p class="note">Já tem o CaetanoPlayer? Esta versão instala por cima da anterior sem apagar os dados. No Fire TV, libere “Instalar apps desconhecidos” para o navegador ou Downloader usado.</p>
+  </section>
+
+  <details>
+    <summary>Conferir o arquivo (SHA-256)</summary>
+    <code>9eaf37f22405141387e659c14613e4816e9e4c5d3f3ccf76f57bc10551c1dd14</code>
+  </details>
+
+  <p class="foot">CaetanoPlayer · <a href="https://github.com/fladimircaetano-hub/apps-apk/releases/tag/caetano-v1.0.3" rel="noopener">notas da versão</a></p>
+</main>
+<script>
+  (function () {
+    var ua = navigator.userAgent || '';
+    if (!/Android/i.test(ua)) document.getElementById('hint').classList.add('show');
+  })();
+</script>
+</body>
+</html>
